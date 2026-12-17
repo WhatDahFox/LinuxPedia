@@ -1,0 +1,27 @@
+h4 {
+            color :white;
+            background: blue;
+        }
+li {
+    font-weight: bold;
+}
+.exemple {
+    color: grey;
+}
+.about-title {
+    background: rebeccapurple;
+}
+#about-title {
+    background: pink;
+}
+ol li#ol {
+    color:white;
+    background:yellowgreen;
+}
+ul li#ul {color:white;
+    background: orangered;
+
+}
+.astuce {
+    color:#008500a3;
+}

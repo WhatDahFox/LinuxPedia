@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Formation CSS by Grafikart (YT) </title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h5 {
+            color :white;
+            background: black;
+        }
+    </style>
+</head>
+<body>
+   <h2> 0 --- Introduction </h2>
+   <h3> 3 insertion de CSS possible :</h3>
+   <ul> 
+        <li> Directement dans les balises HTML. </li>
+        <p class="exemple"> < h5 style="color: white; background: green;"> Exemple < /h5> </p> </li>
+        <h5 style="color: white; background: green;"> Exemple </h5>
+        <li> Via une balise style dans l'en-tête du code  </li>
+        <p class="exemple"> < style> h5 {color :white; background: black;} < /style> </p>
+        <h5> Exemple </h5>
+        <li> Via un fichier CSS externe </li>
+        <p> Création d'un fichier style.css dans le même dossier que le fichier index.html </p>
+        <p> Liaison des deux fichiers en insérant dans l'en-tête le lien vers le fichier style.css </p>
+        <p class="exemple"> < link rel="stylesheet" href="style.css" > </p>
+        <h4> Exemple </h4>
+   </ul>
+   <h2> 1 --- Les sélecteurs </h2>
+   <ul>
+        <li> Les classes </li>
+        <p> Insertion d'une classe dans la balise de l'élément que l'on souhaite modifier. </p>
+        <p> La classe doit être alpha numérique, ne pas commencer par un chiffre, peut être composer de "-" et "_" </p>
+        <p> L'élément peut contenir plusieurs classes qui seront séparées par un espace. </p>
+        <p class="exemple"> < h5 class="about-title"> Exemple < /h5> </p>
+        <p> Puis ajout du style de la classe dans le fichier style.css : </p>
+        <p class="exemple"> .about-title {background: rebeccapurple;} </p>
+        <h5 class="about-title"> Exemple </h5>
+        <li> Les ID </li>
+        <p> Même chose que pour les classes mais l'on remplace class par "id" en HTML </p>
+        <p class="exemple"> < h5 id="about-title"> Exemple < /h5> </p>
+        <p> Et le "." par un "#" en CSS. </p>
+        <p class="exemple"> #about-title {background: pink;} </p>
+        <h5 id="about-title"> Exemple </h5>
+        <li> Les sélecteurs composés </li>
+        <p> Combinaison sans limite de balise pour cibler plus en profondeur. </p>
+        <p> Se compose ainsi : balise parent -> espace -> balise enfant. </p>
+        <p class="exemple"> ul li {color:white; background: orangered;} </p>
+        <p class="exemple"> ol li {color:white; background:yellowgreen;} </p>
+        <li id="ul"> Exemple </li>
+   </ul>
+   <ol>
+        <li id="ol"> Exemple </li>
+   </ol>
+   <ul>
+        <li> Variantes des sélecteurs composés </li>
+        <p>">" Pour styliser uniquement les enfants direct de la balise parent. </p>
+        <p class="exemple"> ul > li {color:white; background: orangered;} </p>
+        <p>"~" Pour styliser les éléments qui suivent celui sélectionné. </p>
+        <p class="exemple"> ul ~ li {color:white; background: orangered;} </p>
+        <p>"+" Pour styliser uniquement l'élément suivant celui sélectionné. </p>
+        <p class="exemple"> ul + li {color:white; background: orangered;} </p>
+        <li> Les priorités de style </li>
+        <p> Lorsque plusieurs règles s'appliquent à un élément : </p>
+        <p> C'est la règle la plus précis qui l'emporte </p>
+        <p> Pour deux règles identiques c'est la dernière règle qui l'emporte </p>
+        <p class="astuce"> Pour vérifier l'application des règles sur un élément : "Clique droit" sur l'élément -> "Inspecter" -> Onglet Styles. </p>
+        <p class="astuce"> Pour essayer des couleurs : Dans l'onglet styles, cliquer sur le carré de couleur </p>
+    </body>
+</html>

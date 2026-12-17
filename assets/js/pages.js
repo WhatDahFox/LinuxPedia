@@ -1,0 +1,1 @@
+const a=document.querySelector('#repo-issues');if(a&&location.hostname.endsWith('.github.io')){const owner=location.hostname.split('.')[0],repo=location.pathname.split('/')[1];if(repo){a.href='https://github.com/'+encodeURIComponent(owner)+'/'+encodeURIComponent(repo)+'/issues/new';a.hidden=false;document.querySelector('#issue-fallback').hidden=true;}}
